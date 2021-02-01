@@ -1,0 +1,737 @@
+D:\SOFT\ssc\Gtrack_c#\Recordbook\bin\Debug\Recordbook.exe.config
+D:\SOFT\ssc\Gtrack_c#\Recordbook\obj\x86\Debug\Recordbook.exe
+D:\SOFT\ssc\Gtrack_c#\Recordbook\obj\x86\Debug\Recordbook.pdb
+D:\SOFT\ssc\Gtrack_c#\Recordbook\bin\Debug\Gtrack.exe.config
+D:\SOFT\ssc\Gtrack_c#\Gtrack\bin\Debug\Gtrack.exe.config
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmsplash.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.Properties.Resources.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.Report.ReportViwer.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\bin\Debug\Gtrack.exe
+D:\SOFT\ssc\Gtrack_c#\Gtrack\bin\Debug\Gtrack.pdb
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmchangepassword.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmlogin.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.exe
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.pdb
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmIteamGroup.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewIteam.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBuyer.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewpfnoauto.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmarchandiser.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpSearching.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmDriver.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmVehicel.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmPurpuse.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanSender.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBookRange.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Sender_Gate.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Receiver_Gate.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanReceiver.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanSender.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Receiver_Gate.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Sender_Gate.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanReceiver.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallanSender.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallan_Sender_Gate.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpyEmpSearching.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompany.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmAddCompany.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewMail.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptbuyerwiseChallan.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptChallanAuditing.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptDeptChallanAuditing.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptallcompanychallan.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateChallanAuditing.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyChallanAuditing.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutGateCmpyChallanAuditing.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptReturnChallanAuditing.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateReturnChallanAuditing.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmcnfupdate.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGpEditDeleteInfo.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmdetails.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrpPFInfo.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnreport.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptGatePassInfo.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserInfo.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptShortExInfo.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYuserwiseSendChallan.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYSendChallan.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnableChallanQtyreport.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptAllChallanDetails.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnReceive.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnsend.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereceiver.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwiseInfo.resources
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.csprojResolveAssemblyReference.cache
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.csproj.GenerateResource.Cache
+D:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpinfoupdate.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\bin\Debug\Gate Track.exe.config
+I:\SOFT\ssc\Gtrack_c#\Gtrack\bin\Debug\Gate Track.exe.manifest
+I:\SOFT\ssc\Gtrack_c#\Gtrack\bin\Debug\Gate Track.application
+I:\SOFT\ssc\Gtrack_c#\Gtrack\bin\Debug\Gate Track.exe
+I:\SOFT\ssc\Gtrack_c#\Gtrack\bin\Debug\Gate Track.pdb
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\ResolveAssemblyReference.cache
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpChallanReceiver.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyReturnChallanAuditing.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYReturnSendChallan.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmSearchIteam.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanReceiver.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Receiver_Gate.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Sender_Gate.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallanSender.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallan_Sender_Gate.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpinfoupdate.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYuserwiseSendChallan.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYSendChallan.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnableChallanQtyreport.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptAllChallanDetails.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnReceive.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnsend.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereceiver.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwiseInfo.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserInfo.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptShortExInfo.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrpPFInfo.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnreport.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptGatePassInfo.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmcnfupdate.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGpEditDeleteInfo.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateReturnChallanAuditing.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptReturnChallanAuditing.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutGateCmpyChallanAuditing.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyChallanAuditing.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptDeptChallanAuditing.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptallcompanychallan.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateChallanAuditing.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptChallanAuditing.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptbuyerwiseChallan.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewMail.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmAddCompany.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompany.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpyEmpSearching.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanSender.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanReceiver.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Receiver_Gate.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Sender_Gate.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBookRange.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanSender.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmPurpuse.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmVehicel.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmDriver.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmarchandiser.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewpfnoauto.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBuyer.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewIteam.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmIteamGroup.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu_BAK.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpSearching.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frm_user_information.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmchangepassword.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmlogin.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmsplash.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.Properties.Resources.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.Report.ReportViwer.resources
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\GenerateResource.read.1.tlog
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\GenerateResource.write.1.tlog
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gate Track.TrustInfo.xml
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gate Track.exe.manifest
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gate Track.application
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gate Track.exe
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gate Track.pdb
+I:\SOFT\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptShipmentChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptShipmentChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpChallanReceiver.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyReturnChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYReturnSendChallan.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmSearchIteam.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanReceiver.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Receiver_Gate.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Sender_Gate.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallanSender.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallan_Sender_Gate.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpinfoupdate.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYuserwiseSendChallan.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYSendChallan.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnableChallanQtyreport.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptAllChallanDetails.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnReceive.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnsend.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereceiver.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwiseInfo.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserInfo.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptShortExInfo.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrpPFInfo.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnreport.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptGatePassInfo.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmcnfupdate.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGpEditDeleteInfo.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateReturnChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptReturnChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutGateCmpyChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptDeptChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptallcompanychallan.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptbuyerwiseChallan.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewMail.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmAddCompany.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompany.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpyEmpSearching.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanSender.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanReceiver.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Receiver_Gate.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Sender_Gate.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBookRange.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanSender.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmPurpuse.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmVehicel.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmDriver.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmarchandiser.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewpfnoauto.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBuyer.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewIteam.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmIteamGroup.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu_BAK.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpSearching.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frm_user_information.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmchangepassword.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmlogin.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmsplash.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.Report.ReportViwer.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.csproj.GenerateResource.Cache
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe.config
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\G_track.Properties.Resources.resources
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe.manifest
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\bin\Debug\GTrack.application
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\bin\Debug\GTrack.pdb
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.TrustInfo.xml
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.exe.manifest
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.application
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.exe
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.pdb
+I:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.csprojResolveAssemblyReference.cache
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe.config
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.exe
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.pdb
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe.manifest
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\bin\Debug\GTrack.application
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\bin\Debug\GTrack.pdb
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.csprojResolveAssemblyReference.cache
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptShipmentChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpChallanReceiver.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyReturnChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYReturnSendChallan.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmSearchIteam.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanReceiver.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Receiver_Gate.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Sender_Gate.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallanSender.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallan_Sender_Gate.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpinfoupdate.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYuserwiseSendChallan.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYSendChallan.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnableChallanQtyreport.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptAllChallanDetails.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnReceive.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnsend.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereceiver.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwiseInfo.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserInfo.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptShortExInfo.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrpPFInfo.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnreport.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptGatePassInfo.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmcnfupdate.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGpEditDeleteInfo.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateReturnChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptReturnChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutGateCmpyChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptDeptChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptallcompanychallan.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptChallanAuditing.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptbuyerwiseChallan.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewMail.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmAddCompany.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompany.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpyEmpSearching.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanSender.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanReceiver.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Receiver_Gate.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Sender_Gate.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBookRange.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanSender.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmPurpuse.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmVehicel.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmDriver.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmarchandiser.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewpfnoauto.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBuyer.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewIteam.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmIteamGroup.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu_BAK.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpSearching.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frm_user_information.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmchangepassword.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmlogin.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmsplash.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\G_track.Properties.Resources.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.Report.ReportViwer.resources
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.csproj.GenerateResource.Cache
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.TrustInfo.xml
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.exe.manifest
+I:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.application
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe.config
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe.manifest
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\bin\Debug\GTrack.application
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\bin\Debug\GTrack.pdb
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptShipmentChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpChallanReceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyReturnChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYReturnSendChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmSearchIteam.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanReceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Receiver_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Sender_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallanSender.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallan_Sender_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpinfoupdate.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYuserwiseSendChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYSendChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnableChallanQtyreport.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptAllChallanDetails.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnReceive.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnsend.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwiseInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptShortExInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrpPFInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnreport.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptGatePassInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmcnfupdate.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGpEditDeleteInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateReturnChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptReturnChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutGateCmpyChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptDeptChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptallcompanychallan.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptbuyerwiseChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewMail.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmAddCompany.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompany.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpyEmpSearching.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanSender.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanReceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Receiver_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Sender_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBookRange.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanSender.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmPurpuse.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmVehicel.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmDriver.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmarchandiser.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewpfnoauto.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBuyer.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewIteam.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmIteamGroup.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu_BAK.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpSearching.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frm_user_information.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmchangepassword.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmlogin.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmsplash.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\G_track.Properties.Resources.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.Report.ReportViwer.resources
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.csproj.GenerateResource.Cache
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.TrustInfo.xml
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.exe.manifest
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.application
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.exe
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.pdb
+G:\SOFT\new UP\ssc\Gtrack_bak\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.csprojResolveAssemblyReference.cache
+G:\SOFT\new UP\ssc\Gtrack_c# -200\Gtrack\bin\Debug\GTrack.exe.config
+G:\SOFT\new UP\ssc\Gtrack_c# -200\Gtrack\obj\x86\Debug\GTrack.exe
+G:\SOFT\new UP\ssc\Gtrack_c# -200\Gtrack\obj\x86\Debug\GTrack.pdb
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\bin\Debug\GTrack.exe.config
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\GTrack.exe
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\GTrack.pdb
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\bin\Debug\GTrack.exe.manifest
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\bin\Debug\GTrack.application
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\bin\Debug\GTrack.exe
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\bin\Debug\GTrack.pdb
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.csprojResolveAssemblyReference.cache
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmRptShipmentChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpChallanReceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyReturnChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYReturnSendChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmSearchIteam.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanReceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Receiver_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Sender_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallanSender.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallan_Sender_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpinfoupdate.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYuserwiseSendChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYSendChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnableChallanQtyreport.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmRptAllChallanDetails.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnReceive.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnsend.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwiseInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmrptShortExInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmrpPFInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnreport.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmrptGatePassInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmcnfupdate.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGpEditDeleteInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateReturnChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmRptReturnChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutGateCmpyChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmRptDeptChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmRptallcompanychallan.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmRptChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmRptbuyerwiseChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmNewMail.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmAddCompany.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompany.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpyEmpSearching.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanSender.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanReceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Receiver_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Sender_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmBookRange.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanSender.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmPurpuse.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmVehicel.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmDriver.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmmarchandiser.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmNewpfnoauto.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmBuyer.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmNewIteam.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmIteamGroup.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu_BAK.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpSearching.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.form.frm_user_information.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.frmchangepassword.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.frmlogin.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.frmsplash.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\G_track.Properties.Resources.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.Report.ReportViwer.resources
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\Gtrack.csproj.GenerateResource.Cache
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\GTrack.TrustInfo.xml
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\GTrack.exe.manifest
+G:\SOFT\new UP\ssc\Gtrack_c# -2009\Gtrack\obj\x86\Debug\GTrack.application
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe.config
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe.manifest
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\bin\Debug\GTrack.application
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\bin\Debug\GTrack.pdb
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptShipmentChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpChallanReceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyReturnChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYReturnSendChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmSearchIteam.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanReceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Receiver_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Sender_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallanSender.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallan_Sender_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpinfoupdate.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYuserwiseSendChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYSendChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnableChallanQtyreport.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptAllChallanDetails.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnReceive.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnsend.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwiseInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptShortExInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrpPFInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnreport.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptGatePassInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmcnfupdate.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGpEditDeleteInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateReturnChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptReturnChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutGateCmpyChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptDeptChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptallcompanychallan.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptbuyerwiseChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewMail.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmAddCompany.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompany.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpyEmpSearching.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanSender.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanReceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Receiver_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Sender_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBookRange.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanSender.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmPurpuse.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmVehicel.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmDriver.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmarchandiser.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewpfnoauto.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBuyer.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewIteam.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmIteamGroup.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu_BAK.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpSearching.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frm_user_information.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmchangepassword.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmlogin.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmsplash.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\G_track.Properties.Resources.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.Report.ReportViwer.resources
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.csproj.GenerateResource.Cache
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.TrustInfo.xml
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.exe.manifest
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.application
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.exe
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.pdb
+G:\SOFT\new UP\ssc\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.csprojResolveAssemblyReference.cache
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\bin\Debug\GTrack.exe.config
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\GTrack.exe
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\GTrack.pdb
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\bin\Debug\GTrack.exe.manifest
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\bin\Debug\GTrack.application
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\bin\Debug\GTrack.exe
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\bin\Debug\GTrack.pdb
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.csprojResolveAssemblyReference.cache
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmRptShipmentChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpChallanReceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyReturnChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYReturnSendChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmSearchIteam.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanReceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Receiver_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Sender_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallanSender.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallan_Sender_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpinfoupdate.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYuserwiseSendChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYSendChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnableChallanQtyreport.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmRptAllChallanDetails.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnReceive.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnsend.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwiseInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmrptShortExInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmrpPFInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnreport.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmrptGatePassInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmcnfupdate.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGpEditDeleteInfo.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateReturnChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmRptReturnChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutGateCmpyChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmRptDeptChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmRptallcompanychallan.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmRptChallanAuditing.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmRptbuyerwiseChallan.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmNewMail.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmAddCompany.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompany.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpyEmpSearching.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanSender.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanReceiver.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Receiver_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Sender_Gate.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmBookRange.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanSender.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmPurpuse.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmVehicel.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmDriver.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmmarchandiser.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmNewpfnoauto.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmBuyer.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmNewIteam.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmIteamGroup.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu_BAK.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpSearching.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.form.frm_user_information.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.frmchangepassword.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.frmlogin.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.frmsplash.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\G_track.Properties.Resources.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.Report.ReportViwer.resources
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\Gtrack.csproj.GenerateResource.Cache
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\GTrack.TrustInfo.xml
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\GTrack.exe.manifest
+G:\SOFT\new UP\ssc\Gtrack_c# - Copy\Gtrack\obj\x86\Debug\GTrack.application
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe.config
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.exe
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.pdb
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe.manifest
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\bin\Debug\GTrack.application
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\bin\Debug\GTrack.pdb
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.csprojResolveAssemblyReference.cache
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptShipmentChallanAuditing.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpChallanReceiver.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyReturnChallanAuditing.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYReturnSendChallan.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmSearchIteam.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanReceiver.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Receiver_Gate.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Sender_Gate.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallanSender.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallan_Sender_Gate.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpinfoupdate.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYuserwiseSendChallan.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYSendChallan.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnableChallanQtyreport.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptAllChallanDetails.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnReceive.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnsend.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereceiver.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwiseInfo.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserInfo.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptShortExInfo.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrpPFInfo.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnreport.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptGatePassInfo.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmcnfupdate.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGpEditDeleteInfo.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateReturnChallanAuditing.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptReturnChallanAuditing.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutGateCmpyChallanAuditing.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyChallanAuditing.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptDeptChallanAuditing.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptallcompanychallan.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateChallanAuditing.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptChallanAuditing.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptbuyerwiseChallan.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewMail.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmAddCompany.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompany.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpyEmpSearching.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanSender.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanReceiver.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Receiver_Gate.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Sender_Gate.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBookRange.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanSender.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmPurpuse.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmVehicel.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmDriver.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmarchandiser.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewpfnoauto.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBuyer.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewIteam.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmIteamGroup.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu_BAK.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpSearching.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frm_user_information.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmchangepassword.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmlogin.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmsplash.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\G_track.Properties.Resources.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.Report.ReportViwer.resources
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.csproj.GenerateResource.Cache
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.TrustInfo.xml
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.exe.manifest
+G:\SOFT\new UP\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.application
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe.config
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.exe
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.pdb
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe.manifest
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\bin\Debug\GTrack.application
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\bin\Debug\GTrack.exe
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\bin\Debug\GTrack.pdb
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.csprojResolveAssemblyReference.cache
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptShipmentChallanAuditing.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpChallanReceiver.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyReturnChallanAuditing.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYReturnSendChallan.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmSearchIteam.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanReceiver.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Receiver_Gate.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturn_Challan_Sender_Gate.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallanSender.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompanyChallan_Sender_Gate.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpinfoupdate.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYuserwiseSendChallan.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptOutCMPYSendChallan.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnableChallanQtyreport.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptAllChallanDetails.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnReceive.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereturnsend.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwisereceiver.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserwiseInfo.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptuserInfo.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptShortExInfo.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrpPFInfo.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnreport.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmrptGatePassInfo.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmcnfupdate.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGpEditDeleteInfo.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateReturnChallanAuditing.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptReturnChallanAuditing.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutGateCmpyChallanAuditing.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptOutCmpyChallanAuditing.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptDeptChallanAuditing.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptallcompanychallan.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptGateChallanAuditing.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptChallanAuditing.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmRptbuyerwiseChallan.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewMail.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmAddCompany.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCompany.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmOutCmpyEmpSearching.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmReturnChallanSender.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanReceiver.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Receiver_Gate.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallan_Sender_Gate.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBookRange.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmChallanSender.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmPurpuse.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmVehicel.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmDriver.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmarchandiser.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewpfnoauto.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmBuyer.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmNewIteam.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmIteamGroup.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmmenu_BAK.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frmEmpSearching.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.form.frm_user_information.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmchangepassword.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmlogin.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.frmsplash.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\G_track.Properties.Resources.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.Report.ReportViwer.resources
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\Gtrack.csproj.GenerateResource.Cache
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.TrustInfo.xml
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.exe.manifest
+G:\SOFT\Software\PJL Software\Desktop Application\Gtrack_c#\Gtrack\obj\x86\Debug\GTrack.application

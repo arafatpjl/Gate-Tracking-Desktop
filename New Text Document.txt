@@ -1,0 +1,12 @@
+  Query = Query + " and SubProcessName IN (" ; 
+
+
+                foreach (DataGridViewRow row in dgvProcess.Rows)
+                {
+                    Query = Query + " '" + row.Cells[1].Value.ToString() + "',";  
+                    
+                }
+
+
+                Query = Query.Substring(0,Query.Length -1);
+                Query = Query + " )"; 

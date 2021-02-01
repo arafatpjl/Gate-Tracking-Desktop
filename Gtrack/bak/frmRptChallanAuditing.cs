@@ -1,0 +1,395 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Windows.Forms;
+using Gtrack.Report;
+using System.Globalization;
+using CrystalDecisions.CrystalReports.Engine;
+
+namespace Gtrack.form
+{
+    public partial class frmRptChallanAuditing : Form
+    {
+
+
+        Gtrack.conn.Mssqlconnect dc = new conn.Mssqlconnect();
+        Gtrack.Extra.call com = new Extra.call();
+        Gtrack.form.Find IS = new Find();
+
+
+
+        string query = "";
+        string iteamname = "";
+        int lngLastID;
+        int challantypeNO;
+        int UserId;
+        int Permission;
+        string rptname;
+        string UserDept;
+        string RPT;
+        DataTable dt = null;
+       
+
+        DataGridViewRow rowuser;
+
+        public frmRptChallanAuditing()
+        {
+            InitializeComponent();
+        }
+
+        private void frmRptChallanAuditingName_Load(object sender, EventArgs e)
+        {
+            UserId = int.Parse("" + com.UserInfo.Rows[0]["UserID"].ToString() + "");
+
+            OptPend.Enabled = false;
+            OptShort.Enabled = false;
+            OptRcvd.Enabled = false;
+
+            try
+            {
+                this.cmbname.SelectedIndexChanged -= new System.EventHandler(this.cmbname_SelectedIndexChanged);
+
+                string squery = "SELECT CompID,CompName FROM Company_Information ORDER BY compid";
+
+                cmbcompany.DataSource = dc.selectquery(squery);
+                cmbcompany.ValueMember = "CompName";
+                cmbcompany.DisplayMember = "CompName";
+                // cboTransactionID.Text = "";
+                cmbcompany.SelectedIndex = -1;
+
+                this.cmbcompany.SelectedIndexChanged += new System.EventHandler(this.cmbcompany_SelectedIndexChanged);
+
+            }
+
+            catch
+            {
+
+            }
+
+        }
+        private void btnpreview_Click(object sender, EventArgs e)
+        {
+            UserId = int.Parse("" + com.UserInfo.Rows[0]["UserID"].ToString() + "");
+
+            ReportViwer RP;
+
+            DataTable dt = new DataTable();
+            if (optRcvr.Checked == false && optSdr.Checked == false)
+            {
+                MessageBox.Show("Select Host  Type");
+                //itmtype.Focus();
+                return;
+            }
+            if (OptPend.Checked == false && OptShort.Checked == false && OptRcvd.Checked == false)
+            {
+                MessageBox.Show("Select Challan  Type");
+                //itmtype.Focus();
+                return;
+            }
+            if (txtFromDate.Text == "")
+            {
+                MessageBox.Show("Type From Date");
+                txtFromDate.Focus();
+                return;
+            }
+
+            if (txtToDate.Text == "")
+            {
+                MessageBox.Show("Type To Date");
+                txtToDate.Focus();
+                return;
+            }
+            if (cmbcompany.Text == "")
+            {
+                MessageBox.Show("Select Company Name");
+                cmbcompany.Focus();
+                return;
+            }
+            if (cmbname.Text == "")
+            {
+                MessageBox.Show("Select  Name");
+                cmbname.Focus();
+                return;
+            }
+            
+
+            //if (cmbcompany.Text == "")
+            //{
+            //    MessageBox.Show("Select Company Name");
+            //    cmbcompany.Focus();
+            //    return;
+            //}
+
+            //if (cmbname.Text == "")
+            //{
+            //    MessageBox.Show("Select  Name");
+            //    cmbname.Focus();
+            //    return;
+            //}
+
+
+            query = "Select Permission FROM Challan_User_Permission WHERE Userid=" + UserId + "";
+            dt = dc.selectquery(query);
+
+            if ((dt.Rows.Count > 0))
+            {
+
+                Permission = int.Parse(dt.Rows[0]["Permission"].ToString());
+
+                if (optSdr.Checked == true && OptPend.Checked == true)
+                {
+                    query = "Truncate Table Temp_SdrPending_Report";
+                    dc.nonselcetquery(query);
+
+                    if (Permission == 0)
+                    {
+
+                        if (txtFromDate.Text == "")
+                        {
+                            query = "Insert into Temp_SdrPending_Report   SELECT SdrCompName,RcvrCompName, GPDate, GPNo, SdrName, SdrEMPCode, SdrDept, SdrSec, RcvrName, RcvrEMPCode, RcvrDept, "
+                                   + " RcvrSec, itemName, SendQty FROM  VIEWChallanSdrPending  where SdrName='" + cmbname.Text + "' ";
+                            dc.nonselcetquery(query);
+                        }
+                        else
+                        {
+
+                            query = "Insert into Temp_SdrPending_Report   SELECT SdrCompName,RcvrCompName, GPDate, GPNo, SdrName, SdrEMPCode, SdrDept, SdrSec, RcvrName, RcvrEMPCode, RcvrDept, "
+                                    + " RcvrSec, itemName, SendQty FROM  VIEWChallanSdrPending  WHERE gpdate between '" + txtFromDate.Text + "' and '" + txtToDate.Text + "' and sdrcompid='" + com.CompanyInfo.Rows[0]["CompID"].ToString() + "' ";
+                            dc.nonselcetquery(query);
+                        }
+                    }
+                    else if (Permission == 1)
+                    {
+                        query = "Insert into Temp_SdrPending_Report   SELECT SdrCompName,RcvrCompName, GPDate, GPNo, SdrName, SdrEMPCode, SdrDept, SdrSec, RcvrName, RcvrEMPCode, RcvrDept, "
+                                    + " RcvrSec, itemName, SendQty FROM  VIEWChallanSdrPending  WHERE gpdate between '" + txtFromDate.Text + "' and '" + txtToDate.Text + "' and sdrcompid='" + com.CompanyInfo.Rows[0]["CompID"].ToString() + "'  and SdrSec='" + FindUserDept(UserId) + "' OR SdrName='" + cmbname.Text + "' ";
+                        dc.nonselcetquery(query);
+                    }
+                    RPT = "rptPending_Challan_SND.rpt";
+
+                }
+
+                else if (optRcvr.Checked == true && OptPend.Checked == true)
+                {
+                    query = "Truncate Table Temp_RcvrPending_Report";
+                    dc.nonselcetquery(query);
+
+                    if (Permission == 0)
+                    {
+                        query = "Insert into Temp_RcvrPending_Report   SELECT SdrCompName,RcvrCompName, GPDate, GPNo, SdrName, SdrEMPCode, SdrDept, SdrSec, RcvrName, RcvrEMPCode, RcvrDept, "
+                                  + " RcvrSec, itemName, SendQty FROM  VIEW_RcvrPending_Report  where gpdate between '" + txtFromDate.Text + "' and '" + txtToDate.Text + "' and MSID='"
+                                  + com.CompanyInfo.Rows[0]["CompID"].ToString() + "' OR RcvrName='" + cmbname.Text + "' ";
+                        dc.nonselcetquery(query);
+                    }
+                    else if (Permission == 1)
+                    {
+                        query = "Insert into Temp_RcvrPending_Report   SELECT SdrCompName,RcvrCompName, GPDate, GPNo, SdrName, SdrEMPCode, SdrDept, SdrSec, RcvrName, RcvrEMPCode, RcvrDept, "
+                                  + " RcvrSec, itemName, SendQty FROM  VIEW_RcvrPending_Report  where gpdate between '" + txtFromDate.Text + "' and '" + txtToDate.Text + "' and MSID='"
+                                  + com.CompanyInfo.Rows[0]["CompID"].ToString() + "'  and RcvrSec='" + FindUserDept(UserId) + "' OR RcvrName='" + cmbname.Text + "' ";
+                        dc.nonselcetquery(query);
+                    }
+                    RPT = "rptPending_Challan_RCV.rpt";
+                }
+
+                else if (optSdr.Checked == true && OptRcvd.Checked == true)
+                {
+
+                    query = "Truncate Table Temp_Rcvd_Challan_Report";
+                    dc.nonselcetquery(query);
+                    if (Permission == 0)
+                    {
+                        query = "Insert into Temp_RcvrPending_Report   SELECT SdrCompName,RcvrCompName, GPDate, GPNo, SdrName, SdrEMPCode, SdrDept, SdrSec, RcvrName, RcvrEMPCode, RcvrDept, "
+                                 + " RcvrSec, itemName, SendQty FROM  VIEW_Rcvd_Challan_Report  where gpdate between '" + txtFromDate.Text + "' and '" + txtToDate.Text + "' and sdrcompid='"
+                                 + com.CompanyInfo.Rows[0]["CompID"].ToString() + "' ";
+                        dc.nonselcetquery(query);
+                    }
+                    else if (Permission == 1)
+                    {
+                        query = "Insert into Temp_RcvrPending_Report   SELECT SdrCompName,RcvrCompName, GPDate, GPNo, SdrName, SdrEMPCode, SdrDept, SdrSec, RcvrName, RcvrEMPCode, RcvrDept, "
+                                 + " RcvrSec, itemName, SendQty FROM  VIEW_Rcvd_Challan_Report  where gpdate between '" + txtFromDate.Text + "' and '" + txtToDate.Text + "' and sdrcompid='"
+                                 + com.CompanyInfo.Rows[0]["CompID"].ToString() + "' and SdrSec='" + FindUserDept(UserId) + "' ";
+                        dc.nonselcetquery(query);
+                    }
+                    else if (Permission == 2)
+                    {
+                        query = "Insert into Temp_RcvrPending_Report   SELECT SdrCompName,RcvrCompName, GPDate, GPNo, SdrName, SdrEMPCode, SdrDept, SdrSec, RcvrName, RcvrEMPCode, RcvrDept, "
+                                 + " RcvrSec, itemName, SendQty FROM  VIEW_Rcvd_ChallanSdrGate_Report  where gpdate between '" + txtFromDate.Text + "' and '" + txtToDate.Text + "' and sdrcompid='"
+                                 + com.CompanyInfo.Rows[0]["CompID"].ToString() + "' and Userid='" + com.UserInfo.Rows[0]["UserID"].ToString() + "' ";
+                        dc.nonselcetquery(query);
+                    }
+                    RPT = "rptRcvd_Challan_SND.rpt";
+                }
+
+
+                else if (optRcvr.Checked == true && OptRcvd.Checked == true)
+                {
+                    query = "Truncate Table Temp_Rcvd_Challan_Report";
+                    dc.nonselcetquery(query);
+                    if (Permission == 0)
+                    {
+                        query = "Insert into Temp_RcvrPending_Report   SELECT SdrCompName,RcvrCompName, GPDate, GPNo, SdrName, SdrEMPCode, SdrDept, SdrSec, RcvrName, RcvrEMPCode, RcvrDept, "
+                                  + " RcvrSec, itemName, SendQty FROM  VIEW_Rcvd_Challan_Report  where gpdate between '" + txtFromDate.Text + "' and '" + txtToDate.Text + "' and MSID='"
+                                  + com.CompanyInfo.Rows[0]["CompID"].ToString() + "' ";
+                        dc.nonselcetquery(query);
+                    }
+                    else if (Permission == 1)
+                    {
+                        query = "Insert into Temp_RcvrPending_Report   SELECT SdrCompName,RcvrCompName, GPDate, GPNo, SdrName, SdrEMPCode, SdrDept, SdrSec, RcvrName, RcvrEMPCode, RcvrDept, "
+                                  + " RcvrSec, itemName, SendQty FROM  VIEW_Rcvd_Challan_Report  where gpdate between '" + txtFromDate.Text + "' and '" + txtToDate.Text + "' and MSID='"
+                                  + com.CompanyInfo.Rows[0]["CompID"].ToString() + "' and RcvrSec='" + FindUserDept(UserId) + "'";
+                        dc.nonselcetquery(query);
+                    }
+                    else if (Permission == 2)
+                    {
+                        query = "Insert into Temp_RcvrPending_Report   SELECT SdrCompName,RcvrCompName, GPDate, GPNo, SdrName, SdrEMPCode, SdrDept, SdrSec, RcvrName, RcvrEMPCode, RcvrDept, "
+                                  + " RcvrSec, itemName, SendQty FROM  VIEW_Rcvd_ChallanRcvrGate_Report  where gpdate between '" + txtFromDate.Text + "' and '" + txtToDate.Text + "' and MSID='"
+                                  + com.CompanyInfo.Rows[0]["CompID"].ToString() + "' and  Userid='" + com.UserInfo.Rows[0]["UserID"].ToString() + "'";
+                        dc.nonselcetquery(query);
+                    }
+                    RPT = "rptRcvd_Challan_RCV.rpt";
+                }
+
+                else if (optSdr.Checked == true && OptShort.Checked == true)
+                {
+                    query = "Truncate Table Temp_Qty_Short_Report";
+                    dc.nonselcetquery(query);
+                    if (Permission == 0)
+                    {
+                        query = "EXEC SP_SDRCHALLAN_QTY_SHORT_REPORT '" + txtFromDate.Text + "' , '" + txtToDate.Text + "', '" + com.CompanyInfo.Rows[0]["CompID"].ToString() + "',FindUserDept(UserId),0";
+                        dc.nonselcetquery(query);
+                    }
+                    else if (Permission == 1)
+                    {
+                        query = "EXEC SP_SDRCHALLAN_QTY_SHORT_REPORT '" + txtFromDate.Text + "' , '" + txtToDate.Text + "', '" + com.CompanyInfo.Rows[0]["CompID"].ToString() + "',FindUserDept(UserId),1";
+                        dc.nonselcetquery(query);
+                    }
+                    RPT = "rptShort_Challan_SND.rpt";
+                }
+
+                else if (optRcvr.Checked == true && OptShort.Checked == true)
+                {
+                    query = "Truncate Table Temp_Qty_Short_Report";
+                    dc.nonselcetquery(query);
+                    if (Permission == 0)
+                    {
+                        query = "EXEC SP_SDRCHALLAN_QTY_SHORT_REPORT '" + txtFromDate.Text + "' , '" + txtToDate.Text + "', '" + com.CompanyInfo.Rows[0]["CompID"].ToString() + "',FindUserDept(UserId),0";
+                        dc.nonselcetquery(query);
+                    }
+                    else if (Permission == 1)
+                    {
+                        query = "EXEC SP_SDRCHALLAN_QTY_SHORT_REPORT '" + txtFromDate.Text + "' , '" + txtToDate.Text + "', '" + com.CompanyInfo.Rows[0]["CompID"].ToString() + "',FindUserDept(UserId),1";
+                        dc.nonselcetquery(query);
+                    }
+                    RPT = "rptShort_Challan_RCV.rpt";
+                }
+
+
+            }
+            else
+            {
+                MessageBox.Show("You have no permission");
+                return;
+            }
+
+
+            RP = new ReportViwer("Challan Auditing", dt, RPT,"");
+            RP.Show();
+
+        }
+
+        private void cmbcompany_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            this.cmbname.SelectedIndexChanged -= new System.EventHandler(this.cmbname_SelectedIndexChanged);
+            IS.addname(cmbname,cmbcompany.SelectedValue.ToString() );
+
+        }
+        private void cboItem_Click(object sender, EventArgs e)
+        {
+
+        }
+
+
+        public string FindUserDept(int userid)
+        {
+            query = "Select Department from Challan_User_Permission where UserId=" + userid + "";
+            dt = dc.selectquery(query);
+            if ((dt.Rows.Count > 0))
+            {
+                UserDept = dt.Rows[0]["Department"].ToString();
+            }
+            return UserDept;
+
+        }
+
+   
+
+       
+
+        private void btnclose_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+      
+
+        private void cbobuyer_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            cmbname.Text = (cmbname.Text.ToUpper());
+            txtEditItem.Text = cmbname.Text;
+            //cbomain.Text = IS.findBuyername(cbobuyer.Text);
+
+        }
+
+        private void txttodate_Leave(object sender, EventArgs e)
+        {
+            IS.txtDate(sender, e);
+        }
+
+        private void txtfromdate_Leave(object sender, EventArgs e)
+        {
+            IS.txtDate(sender, e);
+        }
+
+        private void txtfromdate_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            this.keyDownNext(sender, e);
+        }
+
+        private void txttodate_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            this.keyDownNext(sender, e);
+        }
+        public void keyDownNext(object sender, KeyPressEventArgs e)
+        {
+            if (e.KeyChar == 13)
+            {
+                this.SelectNextControl(this.ActiveControl, true, true, true, true);
+            }
+        }
+
+
+        private void cmbname_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void optSdr_Click(object sender, EventArgs e)
+        {
+            OptPend.Enabled = true;
+            OptShort.Enabled = true;
+            OptRcvd.Enabled = true;
+        }
+
+        private void optRcvr_Click(object sender, EventArgs e)
+        {
+            OptPend.Enabled = true;
+            OptShort.Enabled = true;
+            OptRcvd.Enabled = true;
+        }
+       
+       
+    }
+}

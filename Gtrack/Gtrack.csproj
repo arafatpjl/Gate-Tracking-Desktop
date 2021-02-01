@@ -1,0 +1,733 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{4C8A5246-F259-418B-904D-607ACB5199E9}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>G_track</RootNamespace>
+    <AssemblyName>GTrack</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Untitled-2.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>Gtrack.Program</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>true</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AssemblyOriginatorKeyFile>pjl.snk</AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.VSDesigner, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\CrystalDecisions.VSDesigner.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="Microsoft.ReportViewer.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Configuration">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Management.Instrumentation" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="conn\Mssqlconnect.cs" />
+    <Compile Include="form\frmRptShipmentChallanAuditing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmRptShipmentChallanAuditing.designer.cs">
+      <DependentUpon>frmRptShipmentChallanAuditing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmOutCmpChallanReceiver.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmOutCmpChallanReceiver.designer.cs">
+      <DependentUpon>frmOutCmpChallanReceiver.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmRptOutCmpyReturnChallanAuditing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmRptOutCmpyReturnChallanAuditing.designer.cs">
+      <DependentUpon>frmRptOutCmpyReturnChallanAuditing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmrptOutCMPYReturnSendChallan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmrptOutCMPYReturnSendChallan.designer.cs">
+      <DependentUpon>frmrptOutCMPYReturnSendChallan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmSearchIteam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmSearchIteam.designer.cs">
+      <DependentUpon>frmSearchIteam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmmenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmmenu.designer.cs">
+      <DependentUpon>frmmenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmReturnChallanReceiver.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmReturnChallanReceiver.designer.cs">
+      <DependentUpon>frmReturnChallanReceiver.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmReturn_Challan_Receiver_Gate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmReturn_Challan_Receiver_Gate.designer.cs">
+      <DependentUpon>frmReturn_Challan_Receiver_Gate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmReturn_Challan_Sender_Gate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmReturn_Challan_Sender_Gate.designer.cs">
+      <DependentUpon>frmReturn_Challan_Sender_Gate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmOutCompanyChallanSender.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmOutCompanyChallanSender.designer.cs">
+      <DependentUpon>frmOutCompanyChallanSender.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmOutCompanyChallan_Sender_Gate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmOutCompanyChallan_Sender_Gate.designer.cs">
+      <DependentUpon>frmOutCompanyChallan_Sender_Gate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmEmpinfoupdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmEmpinfoupdate.designer.cs">
+      <DependentUpon>frmEmpinfoupdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmrptOutCMPYuserwiseSendChallan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmrptOutCMPYuserwiseSendChallan.designer.cs">
+      <DependentUpon>frmrptOutCMPYuserwiseSendChallan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmrptOutCMPYSendChallan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmrptOutCMPYSendChallan.designer.cs">
+      <DependentUpon>frmrptOutCMPYSendChallan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmReturnableChallanQtyreport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmReturnableChallanQtyreport.designer.cs">
+      <DependentUpon>frmReturnableChallanQtyreport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmRptAllChallanDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmRptAllChallanDetails.designer.cs">
+      <DependentUpon>frmRptAllChallanDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmrptuserwisereturnReceive.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmrptuserwisereturnReceive.designer.cs">
+      <DependentUpon>frmrptuserwisereturnReceive.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmrptuserwisereturnsend.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmrptuserwisereturnsend.designer.cs">
+      <DependentUpon>frmrptuserwisereturnsend.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmrptuserwisereceiver.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmrptuserwisereceiver.designer.cs">
+      <DependentUpon>frmrptuserwisereceiver.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmrptuserwiseInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmrptuserwiseInfo.designer.cs">
+      <DependentUpon>frmrptuserwiseInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmrptuserInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmrptuserInfo.designer.cs">
+      <DependentUpon>frmrptuserInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmrptShortExInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmrptShortExInfo.designer.cs">
+      <DependentUpon>frmrptShortExInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmrpPFInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmrpPFInfo.designer.cs">
+      <DependentUpon>frmrpPFInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmReturnreport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmReturnreport.designer.cs">
+      <DependentUpon>frmReturnreport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmrptGatePassInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmrptGatePassInfo.designer.cs">
+      <DependentUpon>frmrptGatePassInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmcnfupdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmcnfupdate.designer.cs">
+      <DependentUpon>frmcnfupdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmRptGpEditDeleteInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmRptGpEditDeleteInfo.designer.cs">
+      <DependentUpon>frmRptGpEditDeleteInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmRptGateReturnChallanAuditing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmRptGateReturnChallanAuditing.designer.cs">
+      <DependentUpon>frmRptGateReturnChallanAuditing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmRptReturnChallanAuditing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmRptReturnChallanAuditing.designer.cs">
+      <DependentUpon>frmRptReturnChallanAuditing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmRptOutGateCmpyChallanAuditing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmRptOutGateCmpyChallanAuditing.designer.cs">
+      <DependentUpon>frmRptOutGateCmpyChallanAuditing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmRptOutCmpyChallanAuditing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmRptOutCmpyChallanAuditing.designer.cs">
+      <DependentUpon>frmRptOutCmpyChallanAuditing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmRptDeptChallanAuditing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmRptDeptChallanAuditing.designer.cs">
+      <DependentUpon>frmRptDeptChallanAuditing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmRptallcompanychallan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmRptallcompanychallan.designer.cs">
+      <DependentUpon>frmRptallcompanychallan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmRptGateChallanAuditing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmRptGateChallanAuditing.designer.cs">
+      <DependentUpon>frmRptGateChallanAuditing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmRptChallanAuditing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmRptChallanAuditing.designer.cs">
+      <DependentUpon>frmRptChallanAuditing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmRptbuyerwiseChallan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmRptbuyerwiseChallan.designer.cs">
+      <DependentUpon>frmRptbuyerwiseChallan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmNewMail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmNewMail.designer.cs">
+      <DependentUpon>frmNewMail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmAddCompany.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmAddCompany.designer.cs">
+      <DependentUpon>frmAddCompany.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmOutCompany.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmOutCompany.designer.cs">
+      <DependentUpon>frmOutCompany.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmOutCmpyEmpSearching.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmOutCmpyEmpSearching.designer.cs">
+      <DependentUpon>frmOutCmpyEmpSearching.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmReturnChallanSender.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmReturnChallanSender.designer.cs">
+      <DependentUpon>frmReturnChallanSender.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmChallanReceiver.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmChallanReceiver.designer.cs">
+      <DependentUpon>frmChallanReceiver.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmChallan_Receiver_Gate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmChallan_Receiver_Gate.designer.cs">
+      <DependentUpon>frmChallan_Receiver_Gate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmChallan_Sender_Gate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmChallan_Sender_Gate.designer.cs">
+      <DependentUpon>frmChallan_Sender_Gate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmBookRange.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmBookRange.designer.cs">
+      <DependentUpon>frmBookRange.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmChallanSender.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmChallanSender.designer.cs">
+      <DependentUpon>frmChallanSender.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmPurpuse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmPurpuse.designer.cs">
+      <DependentUpon>frmPurpuse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmVehicel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmVehicel.designer.cs">
+      <DependentUpon>frmVehicel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmDriver.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmDriver.designer.cs">
+      <DependentUpon>frmDriver.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmMerchandiser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmMerchandiser.designer.cs">
+      <DependentUpon>frmMerchandiser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmNewpfnoauto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmNewpfnoauto.designer.cs">
+      <DependentUpon>frmNewpfnoauto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmBuyer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmBuyer.designer.cs">
+      <DependentUpon>frmBuyer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\Find.cs" />
+    <Compile Include="form\frmNewIteam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmNewIteam.designer.cs">
+      <DependentUpon>frmNewIteam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmIteamGroup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmIteamGroup.designer.cs">
+      <DependentUpon>frmIteamGroup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmmenu_BAK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmmenu_BAK.designer.cs">
+      <DependentUpon>frmmenu_BAK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frmEmpSearching.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frmEmpSearching.designer.cs">
+      <DependentUpon>frmEmpSearching.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form\frm_user_information.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form\frm_user_information.designer.cs">
+      <DependentUpon>frm_user_information.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmchangepassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmchangepassword.Designer.cs">
+      <DependentUpon>frmchangepassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Extra\call.cs" />
+    <Compile Include="frmlogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmlogin.Designer.cs">
+      <DependentUpon>frmlogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmsplash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmsplash.Designer.cs">
+      <DependentUpon>frmsplash.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Report\ReportViwer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ReportViwer.Designer.cs">
+      <DependentUpon>ReportViwer.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="form\frmRptShipmentChallanAuditing.resx">
+      <DependentUpon>frmRptShipmentChallanAuditing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmOutCmpChallanReceiver.resx">
+      <DependentUpon>frmOutCmpChallanReceiver.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmRptOutCmpyReturnChallanAuditing.resx">
+      <DependentUpon>frmRptOutCmpyReturnChallanAuditing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmrptOutCMPYReturnSendChallan.resx">
+      <DependentUpon>frmrptOutCMPYReturnSendChallan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmSearchIteam.resx">
+      <DependentUpon>frmSearchIteam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmmenu.resx">
+      <DependentUpon>frmmenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmReturnChallanReceiver.resx">
+      <DependentUpon>frmReturnChallanReceiver.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmReturn_Challan_Receiver_Gate.resx">
+      <DependentUpon>frmReturn_Challan_Receiver_Gate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmReturn_Challan_Sender_Gate.resx">
+      <DependentUpon>frmReturn_Challan_Sender_Gate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmOutCompanyChallanSender.resx">
+      <DependentUpon>frmOutCompanyChallanSender.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmOutCompanyChallan_Sender_Gate.resx">
+      <DependentUpon>frmOutCompanyChallan_Sender_Gate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmEmpinfoupdate.resx">
+      <DependentUpon>frmEmpinfoupdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmrptOutCMPYuserwiseSendChallan.resx">
+      <DependentUpon>frmrptOutCMPYuserwiseSendChallan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmrptOutCMPYSendChallan.resx">
+      <DependentUpon>frmrptOutCMPYSendChallan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmReturnableChallanQtyreport.resx">
+      <DependentUpon>frmReturnableChallanQtyreport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmRptAllChallanDetails.resx">
+      <DependentUpon>frmRptAllChallanDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmrptuserwisereturnReceive.resx">
+      <DependentUpon>frmrptuserwisereturnReceive.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmrptuserwisereturnsend.resx">
+      <DependentUpon>frmrptuserwisereturnsend.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmrptuserwisereceiver.resx">
+      <DependentUpon>frmrptuserwisereceiver.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmrptuserwiseInfo.resx">
+      <DependentUpon>frmrptuserwiseInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmrptuserInfo.resx">
+      <DependentUpon>frmrptuserInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmrptShortExInfo.resx">
+      <DependentUpon>frmrptShortExInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmrpPFInfo.resx">
+      <DependentUpon>frmrpPFInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmReturnreport.resx">
+      <DependentUpon>frmReturnreport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmrptGatePassInfo.resx">
+      <DependentUpon>frmrptGatePassInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmcnfupdate.resx">
+      <DependentUpon>frmcnfupdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmRptGpEditDeleteInfo.resx">
+      <DependentUpon>frmRptGpEditDeleteInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmRptGateReturnChallanAuditing.resx">
+      <DependentUpon>frmRptGateReturnChallanAuditing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmRptReturnChallanAuditing.resx">
+      <DependentUpon>frmRptReturnChallanAuditing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmRptOutGateCmpyChallanAuditing.resx">
+      <DependentUpon>frmRptOutGateCmpyChallanAuditing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmRptOutCmpyChallanAuditing.resx">
+      <DependentUpon>frmRptOutCmpyChallanAuditing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmRptDeptChallanAuditing.resx">
+      <DependentUpon>frmRptDeptChallanAuditing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmRptallcompanychallan.resx">
+      <DependentUpon>frmRptallcompanychallan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmRptGateChallanAuditing.resx">
+      <DependentUpon>frmRptGateChallanAuditing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmRptChallanAuditing.resx">
+      <DependentUpon>frmRptChallanAuditing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmRptbuyerwiseChallan.resx">
+      <DependentUpon>frmRptbuyerwiseChallan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmNewMail.resx">
+      <DependentUpon>frmNewMail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmAddCompany.resx">
+      <DependentUpon>frmAddCompany.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmOutCompany.resx">
+      <DependentUpon>frmOutCompany.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmOutCmpyEmpSearching.resx">
+      <DependentUpon>frmOutCmpyEmpSearching.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmReturnChallanSender.resx">
+      <DependentUpon>frmReturnChallanSender.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmChallanReceiver.resx">
+      <DependentUpon>frmChallanReceiver.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmChallan_Receiver_Gate.resx">
+      <DependentUpon>frmChallan_Receiver_Gate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmChallan_Sender_Gate.resx">
+      <DependentUpon>frmChallan_Sender_Gate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmBookRange.resx">
+      <DependentUpon>frmBookRange.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmChallanSender.resx">
+      <DependentUpon>frmChallanSender.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmPurpuse.resx">
+      <DependentUpon>frmPurpuse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmVehicel.resx">
+      <DependentUpon>frmVehicel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmDriver.resx">
+      <DependentUpon>frmDriver.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmMerchandiser.resx">
+      <DependentUpon>frmMerchandiser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmNewpfnoauto.resx">
+      <DependentUpon>frmNewpfnoauto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmBuyer.resx">
+      <DependentUpon>frmBuyer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmNewIteam.resx">
+      <DependentUpon>frmNewIteam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmIteamGroup.resx">
+      <DependentUpon>frmIteamGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmmenu_BAK.resx">
+      <DependentUpon>frmmenu_BAK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frmEmpSearching.resx">
+      <DependentUpon>frmEmpSearching.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form\frm_user_information.resx">
+      <DependentUpon>frm_user_information.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmchangepassword.resx">
+      <DependentUpon>frmchangepassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmlogin.resx">
+      <DependentUpon>frmlogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmsplash.resx">
+      <DependentUpon>frmsplash.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Report\ReportViwer.resx">
+      <DependentUpon>ReportViwer.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="pjl.snk" />
+    <None Include="Properties\app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Capture2.JPG" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="record.ico" />
+    <Content Include="Untitled-2.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
